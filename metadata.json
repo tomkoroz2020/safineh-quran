@@ -1,0 +1,6 @@
+{
+  "name": "سفینه قرآنی",
+  "description": "نرم‌افزار آموزشی و سرگرمی آفلاین حفظ جزء ۳۰ قرآن کریم و سوره حمد برای کودکان ۳ تا ۱۴ سال در دنیای سه‌بعدی سفینه نور",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

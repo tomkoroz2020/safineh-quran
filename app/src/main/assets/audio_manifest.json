@@ -1,0 +1,3850 @@
+{
+  "version": 1,
+  "reciter": "حنانه خلفی",
+  "entries": [
+    {
+      "surahNumber": 1,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_001",
+      "audioFileName": "surah_001.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 36480,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 380,
+          "endMs": 3720,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 5080,
+          "endMs": 8680,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 9780,
+          "endMs": 12320,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 13340,
+          "endMs": 15980,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 17160,
+          "endMs": 21220,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 22100,
+          "endMs": 25320,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 26620,
+          "endMs": 36480,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 78,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_078",
+      "audioFileName": "surah_078.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 252839,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 5800,
+          "endMs": 9000,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 10680,
+          "endMs": 15260,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 16300,
+          "endMs": 19220,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 20280,
+          "endMs": 23860,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 24900,
+          "endMs": 27320,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 28240,
+          "endMs": 31300,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 33060,
+          "endMs": 36000,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 36880,
+          "endMs": 39220,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 40220,
+          "endMs": 46660,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 47660,
+          "endMs": 50400,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 51360,
+          "endMs": 54540,
+          "verified": true
+        },
+        {
+          "ayahNumber": 12,
+          "startMs": 55520,
+          "endMs": 59880,
+          "verified": true
+        },
+        {
+          "ayahNumber": 13,
+          "startMs": 60900,
+          "endMs": 64620,
+          "verified": true
+        },
+        {
+          "ayahNumber": 14,
+          "startMs": 65520,
+          "endMs": 72660,
+          "verified": true
+        },
+        {
+          "ayahNumber": 15,
+          "startMs": 73760,
+          "endMs": 77620,
+          "verified": true
+        },
+        {
+          "ayahNumber": 16,
+          "startMs": 78760,
+          "endMs": 81720,
+          "verified": true
+        },
+        {
+          "ayahNumber": 17,
+          "startMs": 82940,
+          "endMs": 87520,
+          "verified": true
+        },
+        {
+          "ayahNumber": 18,
+          "startMs": 88420,
+          "endMs": 93940,
+          "verified": true
+        },
+        {
+          "ayahNumber": 19,
+          "startMs": 95060,
+          "endMs": 100520,
+          "verified": true
+        },
+        {
+          "ayahNumber": 20,
+          "startMs": 101780,
+          "endMs": 106360,
+          "verified": true
+        },
+        {
+          "ayahNumber": 21,
+          "startMs": 108140,
+          "endMs": 112640,
+          "verified": true
+        },
+        {
+          "ayahNumber": 22,
+          "startMs": 114400,
+          "endMs": 116560,
+          "verified": true
+        },
+        {
+          "ayahNumber": 23,
+          "startMs": 117960,
+          "endMs": 122660,
+          "verified": true
+        },
+        {
+          "ayahNumber": 24,
+          "startMs": 123900,
+          "endMs": 129640,
+          "verified": true
+        },
+        {
+          "ayahNumber": 25,
+          "startMs": 130860,
+          "endMs": 134720,
+          "verified": true
+        },
+        {
+          "ayahNumber": 26,
+          "startMs": 136280,
+          "endMs": 140140,
+          "verified": true
+        },
+        {
+          "ayahNumber": 27,
+          "startMs": 141700,
+          "endMs": 146540,
+          "verified": true
+        },
+        {
+          "ayahNumber": 28,
+          "startMs": 147900,
+          "endMs": 152300,
+          "verified": true
+        },
+        {
+          "ayahNumber": 29,
+          "startMs": 153400,
+          "endMs": 157620,
+          "verified": true
+        },
+        {
+          "ayahNumber": 30,
+          "startMs": 159060,
+          "endMs": 164300,
+          "verified": true
+        },
+        {
+          "ayahNumber": 31,
+          "startMs": 165180,
+          "endMs": 168820,
+          "verified": true
+        },
+        {
+          "ayahNumber": 32,
+          "startMs": 169540,
+          "endMs": 173080,
+          "verified": true
+        },
+        {
+          "ayahNumber": 33,
+          "startMs": 173940,
+          "endMs": 175400,
+          "verified": true
+        },
+        {
+          "ayahNumber": 34,
+          "startMs": 175580,
+          "endMs": 176520,
+          "verified": true
+        },
+        {
+          "ayahNumber": 35,
+          "startMs": 177540,
+          "endMs": 186340,
+          "verified": true
+        },
+        {
+          "ayahNumber": 36,
+          "startMs": 187300,
+          "endMs": 193940,
+          "verified": true
+        },
+        {
+          "ayahNumber": 37,
+          "startMs": 195200,
+          "endMs": 204020,
+          "verified": true
+        },
+        {
+          "ayahNumber": 38,
+          "startMs": 205000,
+          "endMs": 219980,
+          "verified": true
+        },
+        {
+          "ayahNumber": 39,
+          "startMs": 221900,
+          "endMs": 232740,
+          "verified": true
+        },
+        {
+          "ayahNumber": 40,
+          "startMs": 233960,
+          "endMs": 252839,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 79,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_079",
+      "audioFileName": "surah_079.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 234631,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 8640,
+          "endMs": 11420,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 12740,
+          "endMs": 14760,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 16120,
+          "endMs": 18140,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 19040,
+          "endMs": 21580,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 22760,
+          "endMs": 25360,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 26960,
+          "endMs": 28860,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 29900,
+          "endMs": 33740,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 34660,
+          "endMs": 36980,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 37840,
+          "endMs": 43360,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 44480,
+          "endMs": 48560,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 49600,
+          "endMs": 54220,
+          "verified": true
+        },
+        {
+          "ayahNumber": 12,
+          "startMs": 55260,
+          "endMs": 59260,
+          "verified": true
+        },
+        {
+          "ayahNumber": 13,
+          "startMs": 60220,
+          "endMs": 62040,
+          "verified": true
+        },
+        {
+          "ayahNumber": 14,
+          "startMs": 62340,
+          "endMs": 63200,
+          "verified": true
+        },
+        {
+          "ayahNumber": 15,
+          "startMs": 64300,
+          "endMs": 67120,
+          "verified": true
+        },
+        {
+          "ayahNumber": 16,
+          "startMs": 68000,
+          "endMs": 77820,
+          "verified": true
+        },
+        {
+          "ayahNumber": 17,
+          "startMs": 78680,
+          "endMs": 83700,
+          "verified": true
+        },
+        {
+          "ayahNumber": 18,
+          "startMs": 84520,
+          "endMs": 88060,
+          "verified": true
+        },
+        {
+          "ayahNumber": 19,
+          "startMs": 88820,
+          "endMs": 91720,
+          "verified": true
+        },
+        {
+          "ayahNumber": 20,
+          "startMs": 92560,
+          "endMs": 94500,
+          "verified": true
+        },
+        {
+          "ayahNumber": 21,
+          "startMs": 95200,
+          "endMs": 98000,
+          "verified": true
+        },
+        {
+          "ayahNumber": 22,
+          "startMs": 98700,
+          "endMs": 100680,
+          "verified": true
+        },
+        {
+          "ayahNumber": 23,
+          "startMs": 101440,
+          "endMs": 104680,
+          "verified": true
+        },
+        {
+          "ayahNumber": 24,
+          "startMs": 105620,
+          "endMs": 110760,
+          "verified": true
+        },
+        {
+          "ayahNumber": 25,
+          "startMs": 111840,
+          "endMs": 117120,
+          "verified": true
+        },
+        {
+          "ayahNumber": 26,
+          "startMs": 118140,
+          "endMs": 123560,
+          "verified": true
+        },
+        {
+          "ayahNumber": 27,
+          "startMs": 124440,
+          "endMs": 129320,
+          "verified": true
+        },
+        {
+          "ayahNumber": 28,
+          "startMs": 130180,
+          "endMs": 134300,
+          "verified": true
+        },
+        {
+          "ayahNumber": 29,
+          "startMs": 135220,
+          "endMs": 138860,
+          "verified": true
+        },
+        {
+          "ayahNumber": 30,
+          "startMs": 140160,
+          "endMs": 145140,
+          "verified": true
+        },
+        {
+          "ayahNumber": 31,
+          "startMs": 146020,
+          "endMs": 153000,
+          "verified": true
+        },
+        {
+          "ayahNumber": 32,
+          "startMs": 154180,
+          "endMs": 157100,
+          "verified": true
+        },
+        {
+          "ayahNumber": 33,
+          "startMs": 157360,
+          "endMs": 161400,
+          "verified": true
+        },
+        {
+          "ayahNumber": 34,
+          "startMs": 162180,
+          "endMs": 166920,
+          "verified": true
+        },
+        {
+          "ayahNumber": 35,
+          "startMs": 168020,
+          "endMs": 172240,
+          "verified": true
+        },
+        {
+          "ayahNumber": 36,
+          "startMs": 173360,
+          "endMs": 176700,
+          "verified": true
+        },
+        {
+          "ayahNumber": 37,
+          "startMs": 177540,
+          "endMs": 180860,
+          "verified": true
+        },
+        {
+          "ayahNumber": 38,
+          "startMs": 181920,
+          "endMs": 185920,
+          "verified": true
+        },
+        {
+          "ayahNumber": 39,
+          "startMs": 187020,
+          "endMs": 192460,
+          "verified": true
+        },
+        {
+          "ayahNumber": 40,
+          "startMs": 192720,
+          "endMs": 199440,
+          "verified": true
+        },
+        {
+          "ayahNumber": 41,
+          "startMs": 200880,
+          "endMs": 202220,
+          "verified": true
+        },
+        {
+          "ayahNumber": 42,
+          "startMs": 202460,
+          "endMs": 209380,
+          "verified": true
+        },
+        {
+          "ayahNumber": 43,
+          "startMs": 209620,
+          "endMs": 210600,
+          "verified": true
+        },
+        {
+          "ayahNumber": 44,
+          "startMs": 211320,
+          "endMs": 214660,
+          "verified": true
+        },
+        {
+          "ayahNumber": 45,
+          "startMs": 216520,
+          "endMs": 223560,
+          "verified": true
+        },
+        {
+          "ayahNumber": 46,
+          "startMs": 224620,
+          "endMs": 234631,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 80,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_080",
+      "audioFileName": "surah_080.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 194063,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 7540,
+          "endMs": 11440,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 12320,
+          "endMs": 16120,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 17060,
+          "endMs": 21460,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 22400,
+          "endMs": 23940,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 24180,
+          "endMs": 25080,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 25880,
+          "endMs": 28860,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 29660,
+          "endMs": 33100,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 34300,
+          "endMs": 39680,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 40960,
+          "endMs": 42500,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 43380,
+          "endMs": 46460,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 47580,
+          "endMs": 51840,
+          "verified": true
+        },
+        {
+          "ayahNumber": 12,
+          "startMs": 52860,
+          "endMs": 56780,
+          "verified": true
+        },
+        {
+          "ayahNumber": 13,
+          "startMs": 57860,
+          "endMs": 60680,
+          "verified": true
+        },
+        {
+          "ayahNumber": 14,
+          "startMs": 61400,
+          "endMs": 64700,
+          "verified": true
+        },
+        {
+          "ayahNumber": 15,
+          "startMs": 65620,
+          "endMs": 67420,
+          "verified": true
+        },
+        {
+          "ayahNumber": 16,
+          "startMs": 68280,
+          "endMs": 70820,
+          "verified": true
+        },
+        {
+          "ayahNumber": 17,
+          "startMs": 71680,
+          "endMs": 75640,
+          "verified": true
+        },
+        {
+          "ayahNumber": 18,
+          "startMs": 76480,
+          "endMs": 78740,
+          "verified": true
+        },
+        {
+          "ayahNumber": 19,
+          "startMs": 79660,
+          "endMs": 83480,
+          "verified": true
+        },
+        {
+          "ayahNumber": 20,
+          "startMs": 84460,
+          "endMs": 85460,
+          "verified": true
+        },
+        {
+          "ayahNumber": 21,
+          "startMs": 85660,
+          "endMs": 87260,
+          "verified": true
+        },
+        {
+          "ayahNumber": 22,
+          "startMs": 89620,
+          "endMs": 92760,
+          "verified": true
+        },
+        {
+          "ayahNumber": 23,
+          "startMs": 93780,
+          "endMs": 98840,
+          "verified": true
+        },
+        {
+          "ayahNumber": 24,
+          "startMs": 100160,
+          "endMs": 104840,
+          "verified": true
+        },
+        {
+          "ayahNumber": 25,
+          "startMs": 106020,
+          "endMs": 110940,
+          "verified": true
+        },
+        {
+          "ayahNumber": 26,
+          "startMs": 112060,
+          "endMs": 116740,
+          "verified": true
+        },
+        {
+          "ayahNumber": 27,
+          "startMs": 117700,
+          "endMs": 121200,
+          "verified": true
+        },
+        {
+          "ayahNumber": 28,
+          "startMs": 122220,
+          "endMs": 126100,
+          "verified": true
+        },
+        {
+          "ayahNumber": 29,
+          "startMs": 126920,
+          "endMs": 129240,
+          "verified": true
+        },
+        {
+          "ayahNumber": 30,
+          "startMs": 129820,
+          "endMs": 132440,
+          "verified": true
+        },
+        {
+          "ayahNumber": 31,
+          "startMs": 133300,
+          "endMs": 136000,
+          "verified": true
+        },
+        {
+          "ayahNumber": 32,
+          "startMs": 136960,
+          "endMs": 139960,
+          "verified": true
+        },
+        {
+          "ayahNumber": 33,
+          "startMs": 140820,
+          "endMs": 144520,
+          "verified": true
+        },
+        {
+          "ayahNumber": 34,
+          "startMs": 145680,
+          "endMs": 148540,
+          "verified": true
+        },
+        {
+          "ayahNumber": 35,
+          "startMs": 148900,
+          "endMs": 151640,
+          "verified": true
+        },
+        {
+          "ayahNumber": 36,
+          "startMs": 153360,
+          "endMs": 156960,
+          "verified": true
+        },
+        {
+          "ayahNumber": 37,
+          "startMs": 158140,
+          "endMs": 164200,
+          "verified": true
+        },
+        {
+          "ayahNumber": 38,
+          "startMs": 165460,
+          "endMs": 172200,
+          "verified": true
+        },
+        {
+          "ayahNumber": 39,
+          "startMs": 173080,
+          "endMs": 176980,
+          "verified": true
+        },
+        {
+          "ayahNumber": 40,
+          "startMs": 178040,
+          "endMs": 179720,
+          "verified": true
+        },
+        {
+          "ayahNumber": 41,
+          "startMs": 179920,
+          "endMs": 180960,
+          "verified": true
+        },
+        {
+          "ayahNumber": 42,
+          "startMs": 181720,
+          "endMs": 188860,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 81,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_081",
+      "audioFileName": "surah_081.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 142210,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 8540,
+          "endMs": 11720,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 12880,
+          "endMs": 18520,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 20120,
+          "endMs": 22240,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 23620,
+          "endMs": 25940,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 27200,
+          "endMs": 29980,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 31300,
+          "endMs": 33820,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 34960,
+          "endMs": 38680,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 39920,
+          "endMs": 41900,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 42980,
+          "endMs": 46020,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 47140,
+          "endMs": 49520,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 50720,
+          "endMs": 53580,
+          "verified": true
+        },
+        {
+          "ayahNumber": 12,
+          "startMs": 54640,
+          "endMs": 55680,
+          "verified": true
+        },
+        {
+          "ayahNumber": 13,
+          "startMs": 55900,
+          "endMs": 59280,
+          "verified": true
+        },
+        {
+          "ayahNumber": 14,
+          "startMs": 60640,
+          "endMs": 64640,
+          "verified": true
+        },
+        {
+          "ayahNumber": 15,
+          "startMs": 65740,
+          "endMs": 68400,
+          "verified": true
+        },
+        {
+          "ayahNumber": 16,
+          "startMs": 69380,
+          "endMs": 71800,
+          "verified": true
+        },
+        {
+          "ayahNumber": 17,
+          "startMs": 73160,
+          "endMs": 74800,
+          "verified": true
+        },
+        {
+          "ayahNumber": 18,
+          "startMs": 77360,
+          "endMs": 82420,
+          "verified": true
+        },
+        {
+          "ayahNumber": 19,
+          "startMs": 83980,
+          "endMs": 88900,
+          "verified": true
+        },
+        {
+          "ayahNumber": 20,
+          "startMs": 89920,
+          "endMs": 94040,
+          "verified": true
+        },
+        {
+          "ayahNumber": 21,
+          "startMs": 95460,
+          "endMs": 99360,
+          "verified": true
+        },
+        {
+          "ayahNumber": 22,
+          "startMs": 100380,
+          "endMs": 104120,
+          "verified": true
+        },
+        {
+          "ayahNumber": 23,
+          "startMs": 105600,
+          "endMs": 109120,
+          "verified": true
+        },
+        {
+          "ayahNumber": 24,
+          "startMs": 110060,
+          "endMs": 114020,
+          "verified": true
+        },
+        {
+          "ayahNumber": 25,
+          "startMs": 114980,
+          "endMs": 117400,
+          "verified": true
+        },
+        {
+          "ayahNumber": 26,
+          "startMs": 118480,
+          "endMs": 122540,
+          "verified": true
+        },
+        {
+          "ayahNumber": 27,
+          "startMs": 123480,
+          "endMs": 128860,
+          "verified": true
+        },
+        {
+          "ayahNumber": 28,
+          "startMs": 129140,
+          "endMs": 130220,
+          "verified": true
+        },
+        {
+          "ayahNumber": 29,
+          "startMs": 131620,
+          "endMs": 142210,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 82,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_082",
+      "audioFileName": "surah_082.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 108695,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 6240,
+          "endMs": 10320,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 11320,
+          "endMs": 17140,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 17940,
+          "endMs": 20020,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 20700,
+          "endMs": 24780,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 26080,
+          "endMs": 32980,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 34240,
+          "endMs": 37700,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 38800,
+          "endMs": 44640,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 45940,
+          "endMs": 48500,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 48680,
+          "endMs": 49800,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 51100,
+          "endMs": 55160,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 56260,
+          "endMs": 59280,
+          "verified": true
+        },
+        {
+          "ayahNumber": 12,
+          "startMs": 60500,
+          "endMs": 63580,
+          "verified": true
+        },
+        {
+          "ayahNumber": 13,
+          "startMs": 64820,
+          "endMs": 68700,
+          "verified": true
+        },
+        {
+          "ayahNumber": 14,
+          "startMs": 70100,
+          "endMs": 74340,
+          "verified": true
+        },
+        {
+          "ayahNumber": 15,
+          "startMs": 75660,
+          "endMs": 78680,
+          "verified": true
+        },
+        {
+          "ayahNumber": 16,
+          "startMs": 80080,
+          "endMs": 84740,
+          "verified": true
+        },
+        {
+          "ayahNumber": 17,
+          "startMs": 85960,
+          "endMs": 89700,
+          "verified": true
+        },
+        {
+          "ayahNumber": 18,
+          "startMs": 89860,
+          "endMs": 90840,
+          "verified": true
+        },
+        {
+          "ayahNumber": 19,
+          "startMs": 92160,
+          "endMs": 103840,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 83,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_083",
+      "audioFileName": "surah_083.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 253335,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 9500,
+          "endMs": 15040,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 16400,
+          "endMs": 21100,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 22520,
+          "endMs": 30460,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 31660,
+          "endMs": 33860,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 34680,
+          "endMs": 40280,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 41200,
+          "endMs": 47820,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 49340,
+          "endMs": 53860,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 55580,
+          "endMs": 58380,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 59900,
+          "endMs": 64440,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 65900,
+          "endMs": 70480,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 71980,
+          "endMs": 78500,
+          "verified": true
+        },
+        {
+          "ayahNumber": 12,
+          "startMs": 80000,
+          "endMs": 80740,
+          "verified": true
+        },
+        {
+          "ayahNumber": 13,
+          "startMs": 80920,
+          "endMs": 89740,
+          "verified": true
+        },
+        {
+          "ayahNumber": 14,
+          "startMs": 90500,
+          "endMs": 96480,
+          "verified": true
+        },
+        {
+          "ayahNumber": 15,
+          "startMs": 97500,
+          "endMs": 105600,
+          "verified": true
+        },
+        {
+          "ayahNumber": 16,
+          "startMs": 107080,
+          "endMs": 111960,
+          "verified": true
+        },
+        {
+          "ayahNumber": 17,
+          "startMs": 113680,
+          "endMs": 121480,
+          "verified": true
+        },
+        {
+          "ayahNumber": 18,
+          "startMs": 123020,
+          "endMs": 130220,
+          "verified": true
+        },
+        {
+          "ayahNumber": 19,
+          "startMs": 131460,
+          "endMs": 136240,
+          "verified": true
+        },
+        {
+          "ayahNumber": 20,
+          "startMs": 137560,
+          "endMs": 140440,
+          "verified": true
+        },
+        {
+          "ayahNumber": 21,
+          "startMs": 141640,
+          "endMs": 144800,
+          "verified": true
+        },
+        {
+          "ayahNumber": 22,
+          "startMs": 145840,
+          "endMs": 149740,
+          "verified": true
+        },
+        {
+          "ayahNumber": 23,
+          "startMs": 150560,
+          "endMs": 155340,
+          "verified": true
+        },
+        {
+          "ayahNumber": 24,
+          "startMs": 157300,
+          "endMs": 162380,
+          "verified": true
+        },
+        {
+          "ayahNumber": 25,
+          "startMs": 164200,
+          "endMs": 167680,
+          "verified": true
+        },
+        {
+          "ayahNumber": 26,
+          "startMs": 168780,
+          "endMs": 170080,
+          "verified": true
+        },
+        {
+          "ayahNumber": 27,
+          "startMs": 171500,
+          "endMs": 176580,
+          "verified": true
+        },
+        {
+          "ayahNumber": 28,
+          "startMs": 177900,
+          "endMs": 187140,
+          "verified": true
+        },
+        {
+          "ayahNumber": 29,
+          "startMs": 189200,
+          "endMs": 196780,
+          "verified": true
+        },
+        {
+          "ayahNumber": 30,
+          "startMs": 198660,
+          "endMs": 202700,
+          "verified": true
+        },
+        {
+          "ayahNumber": 31,
+          "startMs": 204400,
+          "endMs": 212480,
+          "verified": true
+        },
+        {
+          "ayahNumber": 32,
+          "startMs": 214440,
+          "endMs": 225980,
+          "verified": true
+        },
+        {
+          "ayahNumber": 33,
+          "startMs": 228080,
+          "endMs": 233020,
+          "verified": true
+        },
+        {
+          "ayahNumber": 34,
+          "startMs": 234560,
+          "endMs": 238240,
+          "verified": true
+        },
+        {
+          "ayahNumber": 35,
+          "startMs": 238520,
+          "endMs": 240600,
+          "verified": true
+        },
+        {
+          "ayahNumber": 36,
+          "startMs": 241500,
+          "endMs": 249200,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 84,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_084",
+      "audioFileName": "surah_084.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 132258,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 5660,
+          "endMs": 8980,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 10240,
+          "endMs": 12440,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 13640,
+          "endMs": 15320,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 16880,
+          "endMs": 19660,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 20520,
+          "endMs": 22700,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 24140,
+          "endMs": 33980,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 35360,
+          "endMs": 39940,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 41200,
+          "endMs": 45300,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 46460,
+          "endMs": 51620,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 52420,
+          "endMs": 58340,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 59300,
+          "endMs": 61820,
+          "verified": true
+        },
+        {
+          "ayahNumber": 12,
+          "startMs": 62680,
+          "endMs": 64800,
+          "verified": true
+        },
+        {
+          "ayahNumber": 13,
+          "startMs": 65620,
+          "endMs": 69600,
+          "verified": true
+        },
+        {
+          "ayahNumber": 14,
+          "startMs": 69780,
+          "endMs": 70720,
+          "verified": true
+        },
+        {
+          "ayahNumber": 15,
+          "startMs": 72140,
+          "endMs": 77140,
+          "verified": true
+        },
+        {
+          "ayahNumber": 16,
+          "startMs": 78200,
+          "endMs": 83660,
+          "verified": true
+        },
+        {
+          "ayahNumber": 17,
+          "startMs": 84620,
+          "endMs": 87760,
+          "verified": true
+        },
+        {
+          "ayahNumber": 18,
+          "startMs": 88480,
+          "endMs": 90520,
+          "verified": true
+        },
+        {
+          "ayahNumber": 19,
+          "startMs": 91140,
+          "endMs": 92460,
+          "verified": true
+        },
+        {
+          "ayahNumber": 20,
+          "startMs": 92700,
+          "endMs": 98240,
+          "verified": true
+        },
+        {
+          "ayahNumber": 21,
+          "startMs": 99380,
+          "endMs": 102440,
+          "verified": true
+        },
+        {
+          "ayahNumber": 22,
+          "startMs": 103200,
+          "endMs": 108520,
+          "verified": true
+        },
+        {
+          "ayahNumber": 23,
+          "startMs": 109340,
+          "endMs": 113100,
+          "verified": true
+        },
+        {
+          "ayahNumber": 24,
+          "startMs": 113800,
+          "endMs": 117420,
+          "verified": true
+        },
+        {
+          "ayahNumber": 25,
+          "startMs": 118200,
+          "endMs": 127000,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 85,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_085",
+      "audioFileName": "surah_085.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 135288,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 6360,
+          "endMs": 10460,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 11460,
+          "endMs": 13960,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 14640,
+          "endMs": 17440,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 18200,
+          "endMs": 21120,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 21880,
+          "endMs": 25340,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 26000,
+          "endMs": 28840,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 30000,
+          "endMs": 35480,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 36300,
+          "endMs": 48840,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 49120,
+          "endMs": 56820,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 58320,
+          "endMs": 76200,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 76420,
+          "endMs": 88860,
+          "verified": true
+        },
+        {
+          "ayahNumber": 12,
+          "startMs": 90200,
+          "endMs": 93720,
+          "verified": true
+        },
+        {
+          "ayahNumber": 13,
+          "startMs": 94560,
+          "endMs": 98360,
+          "verified": true
+        },
+        {
+          "ayahNumber": 14,
+          "startMs": 99480,
+          "endMs": 102400,
+          "verified": true
+        },
+        {
+          "ayahNumber": 15,
+          "startMs": 103260,
+          "endMs": 105640,
+          "verified": true
+        },
+        {
+          "ayahNumber": 16,
+          "startMs": 106420,
+          "endMs": 109200,
+          "verified": true
+        },
+        {
+          "ayahNumber": 17,
+          "startMs": 109960,
+          "endMs": 113160,
+          "verified": true
+        },
+        {
+          "ayahNumber": 18,
+          "startMs": 113900,
+          "endMs": 116040,
+          "verified": true
+        },
+        {
+          "ayahNumber": 19,
+          "startMs": 116760,
+          "endMs": 120620,
+          "verified": true
+        },
+        {
+          "ayahNumber": 20,
+          "startMs": 121420,
+          "endMs": 127140,
+          "verified": true
+        },
+        {
+          "ayahNumber": 21,
+          "startMs": 128100,
+          "endMs": 131680,
+          "verified": true
+        },
+        {
+          "ayahNumber": 22,
+          "startMs": 132360,
+          "endMs": 135288,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 86,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_086",
+      "audioFileName": "surah_086.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 116063,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 9640,
+          "endMs": 16560,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 17480,
+          "endMs": 22660,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 24080,
+          "endMs": 29020,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 30300,
+          "endMs": 35000,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 36280,
+          "endMs": 41760,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 42720,
+          "endMs": 46400,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 47280,
+          "endMs": 56460,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 57780,
+          "endMs": 63920,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 64740,
+          "endMs": 68440,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 69240,
+          "endMs": 75340,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 76000,
+          "endMs": 83020,
+          "verified": true
+        },
+        {
+          "ayahNumber": 12,
+          "startMs": 84380,
+          "endMs": 88160,
+          "verified": true
+        },
+        {
+          "ayahNumber": 13,
+          "startMs": 89680,
+          "endMs": 91580,
+          "verified": true
+        },
+        {
+          "ayahNumber": 14,
+          "startMs": 91940,
+          "endMs": 96940,
+          "verified": true
+        },
+        {
+          "ayahNumber": 15,
+          "startMs": 97320,
+          "endMs": 103540,
+          "verified": true
+        },
+        {
+          "ayahNumber": 16,
+          "startMs": 104280,
+          "endMs": 107240,
+          "verified": true
+        },
+        {
+          "ayahNumber": 17,
+          "startMs": 108040,
+          "endMs": 116063,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 87,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_087",
+      "audioFileName": "surah_087.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 124631,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 10800,
+          "endMs": 16120,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 16280,
+          "endMs": 17720,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 19100,
+          "endMs": 22660,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 23880,
+          "endMs": 31920,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 33040,
+          "endMs": 37420,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 38400,
+          "endMs": 41160,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 42000,
+          "endMs": 49700,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 50920,
+          "endMs": 58660,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 59820,
+          "endMs": 64320,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 65040,
+          "endMs": 68300,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 69160,
+          "endMs": 72460,
+          "verified": true
+        },
+        {
+          "ayahNumber": 12,
+          "startMs": 73620,
+          "endMs": 81820,
+          "verified": true
+        },
+        {
+          "ayahNumber": 13,
+          "startMs": 82780,
+          "endMs": 86940,
+          "verified": true
+        },
+        {
+          "ayahNumber": 14,
+          "startMs": 87940,
+          "endMs": 90960,
+          "verified": true
+        },
+        {
+          "ayahNumber": 15,
+          "startMs": 92420,
+          "endMs": 96180,
+          "verified": true
+        },
+        {
+          "ayahNumber": 16,
+          "startMs": 97800,
+          "endMs": 104960,
+          "verified": true
+        },
+        {
+          "ayahNumber": 17,
+          "startMs": 105340,
+          "endMs": 111560,
+          "verified": true
+        },
+        {
+          "ayahNumber": 18,
+          "startMs": 112300,
+          "endMs": 115260,
+          "verified": true
+        },
+        {
+          "ayahNumber": 19,
+          "startMs": 116080,
+          "endMs": 124631,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 88,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_088",
+      "audioFileName": "surah_088.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 157519,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 12760,
+          "endMs": 15140,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 16180,
+          "endMs": 18560,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 20180,
+          "endMs": 22700,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 23880,
+          "endMs": 29240,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 30240,
+          "endMs": 34680,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 36060,
+          "endMs": 42940,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 43940,
+          "endMs": 50660,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 51780,
+          "endMs": 54840,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 56120,
+          "endMs": 59220,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 60460,
+          "endMs": 63440,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 64480,
+          "endMs": 70500,
+          "verified": true
+        },
+        {
+          "ayahNumber": 12,
+          "startMs": 72140,
+          "endMs": 77220,
+          "verified": true
+        },
+        {
+          "ayahNumber": 13,
+          "startMs": 78620,
+          "endMs": 82380,
+          "verified": true
+        },
+        {
+          "ayahNumber": 14,
+          "startMs": 83740,
+          "endMs": 86660,
+          "verified": true
+        },
+        {
+          "ayahNumber": 15,
+          "startMs": 87720,
+          "endMs": 90420,
+          "verified": true
+        },
+        {
+          "ayahNumber": 16,
+          "startMs": 91480,
+          "endMs": 97200,
+          "verified": true
+        },
+        {
+          "ayahNumber": 17,
+          "startMs": 99540,
+          "endMs": 102600,
+          "verified": true
+        },
+        {
+          "ayahNumber": 18,
+          "startMs": 103880,
+          "endMs": 107600,
+          "verified": true
+        },
+        {
+          "ayahNumber": 19,
+          "startMs": 108860,
+          "endMs": 113020,
+          "verified": true
+        },
+        {
+          "ayahNumber": 20,
+          "startMs": 114460,
+          "endMs": 124160,
+          "verified": true
+        },
+        {
+          "ayahNumber": 21,
+          "startMs": 125360,
+          "endMs": 129140,
+          "verified": true
+        },
+        {
+          "ayahNumber": 22,
+          "startMs": 130660,
+          "endMs": 132560,
+          "verified": true
+        },
+        {
+          "ayahNumber": 23,
+          "startMs": 132920,
+          "endMs": 137920,
+          "verified": true
+        },
+        {
+          "ayahNumber": 24,
+          "startMs": 138300,
+          "endMs": 146120,
+          "verified": true
+        },
+        {
+          "ayahNumber": 25,
+          "startMs": 146680,
+          "endMs": 148220,
+          "verified": true
+        },
+        {
+          "ayahNumber": 26,
+          "startMs": 149020,
+          "endMs": 157519,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 89,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_089",
+      "audioFileName": "surah_089.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 215041,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 9540,
+          "endMs": 10720,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 11680,
+          "endMs": 13440,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 15380,
+          "endMs": 18920,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 20820,
+          "endMs": 24900,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 26160,
+          "endMs": 28660,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 29760,
+          "endMs": 37700,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 38280,
+          "endMs": 39960,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 41360,
+          "endMs": 48880,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 50600,
+          "endMs": 53620,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 55140,
+          "endMs": 59360,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 60660,
+          "endMs": 64180,
+          "verified": true
+        },
+        {
+          "ayahNumber": 12,
+          "startMs": 65500,
+          "endMs": 76020,
+          "verified": true
+        },
+        {
+          "ayahNumber": 13,
+          "startMs": 76180,
+          "endMs": 76840,
+          "verified": true
+        },
+        {
+          "ayahNumber": 14,
+          "startMs": 78400,
+          "endMs": 88040,
+          "verified": true
+        },
+        {
+          "ayahNumber": 15,
+          "startMs": 89520,
+          "endMs": 101900,
+          "verified": true
+        },
+        {
+          "ayahNumber": 16,
+          "startMs": 103560,
+          "endMs": 114000,
+          "verified": true
+        },
+        {
+          "ayahNumber": 17,
+          "startMs": 115220,
+          "endMs": 121080,
+          "verified": true
+        },
+        {
+          "ayahNumber": 18,
+          "startMs": 122300,
+          "endMs": 127960,
+          "verified": true
+        },
+        {
+          "ayahNumber": 19,
+          "startMs": 129580,
+          "endMs": 138080,
+          "verified": true
+        },
+        {
+          "ayahNumber": 20,
+          "startMs": 138320,
+          "endMs": 143040,
+          "verified": true
+        },
+        {
+          "ayahNumber": 21,
+          "startMs": 144240,
+          "endMs": 148420,
+          "verified": true
+        },
+        {
+          "ayahNumber": 22,
+          "startMs": 149860,
+          "endMs": 159720,
+          "verified": true
+        },
+        {
+          "ayahNumber": 23,
+          "startMs": 161240,
+          "endMs": 174440,
+          "verified": true
+        },
+        {
+          "ayahNumber": 24,
+          "startMs": 176160,
+          "endMs": 181960,
+          "verified": true
+        },
+        {
+          "ayahNumber": 25,
+          "startMs": 182980,
+          "endMs": 186760,
+          "verified": true
+        },
+        {
+          "ayahNumber": 26,
+          "startMs": 188280,
+          "endMs": 193000,
+          "verified": true
+        },
+        {
+          "ayahNumber": 27,
+          "startMs": 193600,
+          "endMs": 198740,
+          "verified": true
+        },
+        {
+          "ayahNumber": 28,
+          "startMs": 199600,
+          "endMs": 203760,
+          "verified": true
+        },
+        {
+          "ayahNumber": 29,
+          "startMs": 204300,
+          "endMs": 205900,
+          "verified": true
+        },
+        {
+          "ayahNumber": 30,
+          "startMs": 206640,
+          "endMs": 215041,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 90,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_090",
+      "audioFileName": "surah_090.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 143230,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 9760,
+          "endMs": 13820,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 14920,
+          "endMs": 22340,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 23360,
+          "endMs": 27640,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 28780,
+          "endMs": 32140,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 33060,
+          "endMs": 41400,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 43200,
+          "endMs": 46640,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 48480,
+          "endMs": 52080,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 54340,
+          "endMs": 56500,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 57940,
+          "endMs": 61460,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 64320,
+          "endMs": 65240,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 66700,
+          "endMs": 72040,
+          "verified": true
+        },
+        {
+          "ayahNumber": 12,
+          "startMs": 73700,
+          "endMs": 76700,
+          "verified": true
+        },
+        {
+          "ayahNumber": 13,
+          "startMs": 78040,
+          "endMs": 81280,
+          "verified": true
+        },
+        {
+          "ayahNumber": 14,
+          "startMs": 83700,
+          "endMs": 91920,
+          "verified": true
+        },
+        {
+          "ayahNumber": 15,
+          "startMs": 94020,
+          "endMs": 98040,
+          "verified": true
+        },
+        {
+          "ayahNumber": 16,
+          "startMs": 99580,
+          "endMs": 105420,
+          "verified": true
+        },
+        {
+          "ayahNumber": 17,
+          "startMs": 106620,
+          "endMs": 121060,
+          "verified": true
+        },
+        {
+          "ayahNumber": 18,
+          "startMs": 121660,
+          "endMs": 126800,
+          "verified": true
+        },
+        {
+          "ayahNumber": 19,
+          "startMs": 127660,
+          "endMs": 133900,
+          "verified": true
+        },
+        {
+          "ayahNumber": 20,
+          "startMs": 134700,
+          "endMs": 143230,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 91,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_091",
+      "audioFileName": "surah_091.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 111021,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 11260,
+          "endMs": 14520,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 15500,
+          "endMs": 18240,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 19860,
+          "endMs": 26860,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 27960,
+          "endMs": 31160,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 32640,
+          "endMs": 36680,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 38060,
+          "endMs": 41420,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 42520,
+          "endMs": 45940,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 47460,
+          "endMs": 54020,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 54320,
+          "endMs": 55120,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 56380,
+          "endMs": 62420,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 63980,
+          "endMs": 73620,
+          "verified": true
+        },
+        {
+          "ayahNumber": 12,
+          "startMs": 75200,
+          "endMs": 77980,
+          "verified": true
+        },
+        {
+          "ayahNumber": 13,
+          "startMs": 79320,
+          "endMs": 89320,
+          "verified": true
+        },
+        {
+          "ayahNumber": 14,
+          "startMs": 89940,
+          "endMs": 102160,
+          "verified": true
+        },
+        {
+          "ayahNumber": 15,
+          "startMs": 102980,
+          "endMs": 111021,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 92,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_092",
+      "audioFileName": "surah_092.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 136308,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 12760,
+          "endMs": 16380,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 17480,
+          "endMs": 20320,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 21540,
+          "endMs": 28380,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 29840,
+          "endMs": 32840,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 34060,
+          "endMs": 38400,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 39400,
+          "endMs": 41440,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 42300,
+          "endMs": 45100,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 46240,
+          "endMs": 51600,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 53000,
+          "endMs": 55900,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 57160,
+          "endMs": 61700,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 63280,
+          "endMs": 73320,
+          "verified": true
+        },
+        {
+          "ayahNumber": 12,
+          "startMs": 74300,
+          "endMs": 77240,
+          "verified": true
+        },
+        {
+          "ayahNumber": 13,
+          "startMs": 78200,
+          "endMs": 86400,
+          "verified": true
+        },
+        {
+          "ayahNumber": 14,
+          "startMs": 87700,
+          "endMs": 94220,
+          "verified": true
+        },
+        {
+          "ayahNumber": 15,
+          "startMs": 95400,
+          "endMs": 100540,
+          "verified": true
+        },
+        {
+          "ayahNumber": 16,
+          "startMs": 101400,
+          "endMs": 103280,
+          "verified": true
+        },
+        {
+          "ayahNumber": 17,
+          "startMs": 104440,
+          "endMs": 108220,
+          "verified": true
+        },
+        {
+          "ayahNumber": 18,
+          "startMs": 109740,
+          "endMs": 114460,
+          "verified": true
+        },
+        {
+          "ayahNumber": 19,
+          "startMs": 115060,
+          "endMs": 123600,
+          "verified": true
+        },
+        {
+          "ayahNumber": 20,
+          "startMs": 124320,
+          "endMs": 127360,
+          "verified": true
+        },
+        {
+          "ayahNumber": 21,
+          "startMs": 128080,
+          "endMs": 136308,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 93,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_093",
+      "audioFileName": "surah_093.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 88268,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 13040,
+          "endMs": 17100,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 18120,
+          "endMs": 21960,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 23020,
+          "endMs": 27000,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 28560,
+          "endMs": 33380,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 34400,
+          "endMs": 39140,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 40740,
+          "endMs": 49960,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 51080,
+          "endMs": 55200,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 56360,
+          "endMs": 60140,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 61660,
+          "endMs": 66400,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 66980,
+          "endMs": 72140,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 72980,
+          "endMs": 80360,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 94,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_094",
+      "audioFileName": "surah_094.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 65646,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 11820,
+          "endMs": 18620,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 19540,
+          "endMs": 22600,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 23380,
+          "endMs": 29740,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 30500,
+          "endMs": 32840,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 33980,
+          "endMs": 37780,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 39260,
+          "endMs": 46560,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 46740,
+          "endMs": 53160,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 53840,
+          "endMs": 57980,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 95,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_095",
+      "audioFileName": "surah_095.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 46236,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 5920,
+          "endMs": 11340,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 12160,
+          "endMs": 15000,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 16040,
+          "endMs": 20220,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 20440,
+          "endMs": 22120,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 23320,
+          "endMs": 27800,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 29160,
+          "endMs": 36320,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 37720,
+          "endMs": 41100,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 42000,
+          "endMs": 46236,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 96,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_096",
+      "audioFileName": "surah_096.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 86805,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 10040,
+          "endMs": 13000,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 13800,
+          "endMs": 16420,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 17060,
+          "endMs": 19580,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 20960,
+          "endMs": 25000,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 26120,
+          "endMs": 31720,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 32660,
+          "endMs": 33740,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 33980,
+          "endMs": 34840,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 35740,
+          "endMs": 39220,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 40080,
+          "endMs": 42620,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 43380,
+          "endMs": 45560,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 46440,
+          "endMs": 50080,
+          "verified": true
+        },
+        {
+          "ayahNumber": 12,
+          "startMs": 50920,
+          "endMs": 53020,
+          "verified": true
+        },
+        {
+          "ayahNumber": 13,
+          "startMs": 53980,
+          "endMs": 57820,
+          "verified": true
+        },
+        {
+          "ayahNumber": 14,
+          "startMs": 58760,
+          "endMs": 63460,
+          "verified": true
+        },
+        {
+          "ayahNumber": 15,
+          "startMs": 64780,
+          "endMs": 71280,
+          "verified": true
+        },
+        {
+          "ayahNumber": 16,
+          "startMs": 72500,
+          "endMs": 76320,
+          "verified": true
+        },
+        {
+          "ayahNumber": 17,
+          "startMs": 77220,
+          "endMs": 78920,
+          "verified": true
+        },
+        {
+          "ayahNumber": 18,
+          "startMs": 79880,
+          "endMs": 81720,
+          "verified": true
+        },
+        {
+          "ayahNumber": 19,
+          "startMs": 82520,
+          "endMs": 86805,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 97,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_097",
+      "audioFileName": "surah_097.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 55823,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 13240,
+          "endMs": 20740,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 22020,
+          "endMs": 27740,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 29340,
+          "endMs": 34900,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 36420,
+          "endMs": 49460,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 50720,
+          "endMs": 55823,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 98,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_098",
+      "audioFileName": "surah_098.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 107180,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 6140,
+          "endMs": 16420,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 18220,
+          "endMs": 23640,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 25000,
+          "endMs": 28040,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 29740,
+          "endMs": 39520,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 40880,
+          "endMs": 58360,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 60320,
+          "endMs": 74960,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 76420,
+          "endMs": 84620,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 85660,
+          "endMs": 103540,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 99,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_099",
+      "audioFileName": "surah_099.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 46027,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 5160,
+          "endMs": 11000,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 11260,
+          "endMs": 12100,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 12860,
+          "endMs": 16200,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 17000,
+          "endMs": 20680,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 21580,
+          "endMs": 24680,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 25540,
+          "endMs": 31560,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 33180,
+          "endMs": 38260,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 39760,
+          "endMs": 41480,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 100,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_100",
+      "audioFileName": "surah_100.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 52453,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 5380,
+          "endMs": 7540,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 8380,
+          "endMs": 10480,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 11320,
+          "endMs": 13440,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 14220,
+          "endMs": 16340,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 17180,
+          "endMs": 19340,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 20840,
+          "endMs": 25880,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 27400,
+          "endMs": 31240,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 32420,
+          "endMs": 36460,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 37640,
+          "endMs": 41880,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 43040,
+          "endMs": 44360,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 44600,
+          "endMs": 45760,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 101,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_101",
+      "audioFileName": "surah_101.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 82051,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 13040,
+          "endMs": 17980,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 19220,
+          "endMs": 24120,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 25620,
+          "endMs": 30000,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 31040,
+          "endMs": 38700,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 39960,
+          "endMs": 46420,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 47340,
+          "endMs": 54100,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 55620,
+          "endMs": 60340,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 60940,
+          "endMs": 66080,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 66940,
+          "endMs": 71100,
+          "verified": true
+        },
+        {
+          "ayahNumber": 10,
+          "startMs": 71640,
+          "endMs": 73200,
+          "verified": true
+        },
+        {
+          "ayahNumber": 11,
+          "startMs": 73980,
+          "endMs": 82051,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 102,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_102",
+      "audioFileName": "surah_102.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 42553,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 5180,
+          "endMs": 7220,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 8540,
+          "endMs": 10500,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 11700,
+          "endMs": 14520,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 15700,
+          "endMs": 19380,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 20540,
+          "endMs": 24640,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 25680,
+          "endMs": 28640,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 30180,
+          "endMs": 34920,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 36180,
+          "endMs": 37620,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 103,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_103",
+      "audioFileName": "surah_103.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 36362,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 7640,
+          "endMs": 12900,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 14000,
+          "endMs": 14860,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 16640,
+          "endMs": 32900,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 104,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_104",
+      "audioFileName": "surah_104.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 44460,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 9720,
+          "endMs": 12980,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 14400,
+          "endMs": 18100,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 19260,
+          "endMs": 23120,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 24340,
+          "endMs": 27580,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 29020,
+          "endMs": 31320,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 32500,
+          "endMs": 33540,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 33760,
+          "endMs": 35660,
+          "verified": true
+        },
+        {
+          "ayahNumber": 8,
+          "startMs": 36980,
+          "endMs": 40480,
+          "verified": true
+        },
+        {
+          "ayahNumber": 9,
+          "startMs": 41680,
+          "endMs": 44460,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 105,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_105",
+      "audioFileName": "surah_105.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 51487,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 13520,
+          "endMs": 20500,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 21860,
+          "endMs": 27380,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 28680,
+          "endMs": 34620,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 36020,
+          "endMs": 43720,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 45020,
+          "endMs": 51487,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 106,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_106",
+      "audioFileName": "surah_106.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 43598,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 13500,
+          "endMs": 16660,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 18020,
+          "endMs": 24740,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 26300,
+          "endMs": 31420,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 32320,
+          "endMs": 43598,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 107,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_107",
+      "audioFileName": "surah_107.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 38138,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 5500,
+          "endMs": 9200,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 10540,
+          "endMs": 14180,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 15340,
+          "endMs": 18080,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 18360,
+          "endMs": 19240,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 20720,
+          "endMs": 23340,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 24660,
+          "endMs": 29280,
+          "verified": true
+        },
+        {
+          "ayahNumber": 7,
+          "startMs": 30220,
+          "endMs": 34080,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 108,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_108",
+      "audioFileName": "surah_108.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 28969,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 7120,
+          "endMs": 12420,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 13120,
+          "endMs": 18840,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 20100,
+          "endMs": 23380,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 109,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_109",
+      "audioFileName": "surah_109.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 52845,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 7440,
+          "endMs": 12540,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 13040,
+          "endMs": 18300,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 19200,
+          "endMs": 24260,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 25200,
+          "endMs": 32240,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 33200,
+          "endMs": 39180,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 40080,
+          "endMs": 47400,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 110,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_110",
+      "audioFileName": "surah_110.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 25234,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 5220,
+          "endMs": 8980,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 10460,
+          "endMs": 16620,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 17760,
+          "endMs": 21000,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 111,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_111",
+      "audioFileName": "surah_111.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 29361,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 5480,
+          "endMs": 9980,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 10940,
+          "endMs": 15400,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 16940,
+          "endMs": 19960,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 20760,
+          "endMs": 24080,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 25000,
+          "endMs": 29361,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 112,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_112",
+      "audioFileName": "surah_112.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 27010,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 6900,
+          "endMs": 12160,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 12700,
+          "endMs": 15480,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 16000,
+          "endMs": 17200,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 17500,
+          "endMs": 21860,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 113,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_113",
+      "audioFileName": "surah_113.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 26462,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 5080,
+          "endMs": 7520,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 8440,
+          "endMs": 10740,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 11960,
+          "endMs": 15540,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 17020,
+          "endMs": 19200,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 19400,
+          "endMs": 21160,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "surahNumber": 114,
+      "reciter": "حنانه خلفی",
+      "audioResourceName": "surah_114",
+      "audioFileName": "surah_114.mp3",
+      "audioStatus": "AVAILABLE_BUNDLED",
+      "durationMs": 49266,
+      "timingStatus": "VERIFIED",
+      "ayahTimings": [
+        {
+          "ayahNumber": 1,
+          "startMs": 7260,
+          "endMs": 12820,
+          "verified": true
+        },
+        {
+          "ayahNumber": 2,
+          "startMs": 13680,
+          "endMs": 18560,
+          "verified": true
+        },
+        {
+          "ayahNumber": 3,
+          "startMs": 19100,
+          "endMs": 23620,
+          "verified": true
+        },
+        {
+          "ayahNumber": 4,
+          "startMs": 24060,
+          "endMs": 28200,
+          "verified": true
+        },
+        {
+          "ayahNumber": 5,
+          "startMs": 28820,
+          "endMs": 35400,
+          "verified": true
+        },
+        {
+          "ayahNumber": 6,
+          "startMs": 35860,
+          "endMs": 42100,
+          "verified": true
+        }
+      ]
+    }
+  ]
+}
